@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1VR4SBZBY8"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1VR4SBZBY8',{page_title:'strategy-oscar'});</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scld media</title>
+<meta name="claude:search" content="A private, interactive YouTube strategy page for an email marketing agency, in a clean white style. Readers jump between sections, switch to a 5-minute version, tick off action steps, open ready-to-record video briefs and copy hooks. Similar to a strategy report or playbook microsite.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300..700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--soft:#F6F6F4;--soft2:#F2F2F0;--line:#E6E6E2;--line2:#DADAD6;--ink:#101010;--muted:#5F5F5F;--faint:#8A8A85;--blue:#2450D6;--bluebg:#EDF2FF;--blueline:#C7D5FB;--bluetext:#1B2B5C;--red:#C9353B;--redbg:#FDECEC;--r:22px}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:'Lexend',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:500 15px 'Lexend',sans-serif;border-radius:14px;padding:13px 20px;border:1px solid transparent;cursor:pointer;min-height:44px}
+.btn-dark{background:var(--ink);color:#fff}.btn-light{background:#fff;color:var(--ink);border-color:var(--line2)}
+.btn:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;top:0;left:0;height:3px;background:var(--ink);width:0;z-index:60}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font-weight:600;text-decoration:none;letter-spacing:-.02em}
+.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line)}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;text-decoration:none;font-size:14px;color:var(--muted);padding:12px 12px;border-bottom:2px solid transparent;white-space:nowrap}
+.toc a.on{color:var(--ink);border-color:var(--ink)}
+.toc a .k{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-left:6px;vertical-align:middle}
+.short .toc a:not(.key){display:none}
+</style>
+<div class="bar" id="bar"></div>
+<header class="nav">
+<div class="wrap nav-in">
+<a class="logo" href="#top">scld media</a>
+<div style="display:flex;gap:8px">
+<button class="btn btn-light" id="mode" type="button" aria-pressed="false">5-minute version</button>
+<a class="btn btn-dark" href="https://cal.com/scldmedia/call" target="_blank" rel="noopener">Book a call</a>
+</div>
+</div>
+<nav class="wrap toc" id="toc" aria-label="Sections"></nav>
+</header>
+
+<style>
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;color:var(--muted);margin-bottom:16px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:14ch}
+.hero .sub{font-size:clamp(18px,2vw,21px);color:var(--muted);font-weight:300;margin-top:18px;max-width:52ch}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:40px}
+.sum div{background:var(--soft);border-radius:var(--r);padding:24px}
+.sum h3{font-size:15px;color:var(--faint);font-weight:500;letter-spacing:0;margin-bottom:12px}
+.sum li{list-style:none;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.sum li:first-of-type{border-top:0}
+.sum .dark{background:var(--ink);color:#fff}.sum .dark h3{color:#BDBDB8}.sum .dark li{border-color:#2a2a2a}
+.loom{margin-top:16px;border:1px dashed var(--line2);border-radius:var(--r);padding:18px 24px;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px}
+.play{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<p class="eyebrow">YouTube strategy · prepared for Oscar Scarcia · December 2026</p>
+<h1>Strike Copy on YouTube</h1>
+<p class="sub">A plan to bring Shopify brands doing $100K+/month to you through YouTube, with your first 6 videos ready to record.</p>
+<div class="sum">
+<div><h3>What we found</h3><ul><li>Big Klaviyo channels teach people doing email, not the owners who hire.</li><li>Your LinkedIn already speaks to owners, and it works.</li><li>Nobody owns “email for brand owners” on YouTube.</li></ul></div>
+<div class="dark"><h3>What to do</h3><ul><li>Position as email for brand owners, not email marketers.</li><li>Publish proof and revenue-leak videos first.</li><li>Use your free 90-day audit as the CTA in every video.</li></ul></div>
+</div>
+</div>
+</section>
+
+<style>
+.sec{padding:clamp(56px,8vw,96px) 0;border-bottom:1px solid var(--line)}
+.short .sec:not(.key){display:none}
+.sh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.sh h2{font-size:clamp(30px,4.4vw,48px)}
+.sh p{color:var(--muted);font-size:17px;font-weight:300;margin-top:10px;max-width:60ch}
+.meta{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--faint);white-space:nowrap}
+.keytag{background:var(--redbg);color:var(--red);font-weight:600;border-radius:20px;padding:4px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card .lab{font-size:13px;color:var(--faint);margin-bottom:8px}
+.card.dk{background:var(--ink);border-color:var(--ink);color:#fff}.card.dk p{color:#D8D8D3}.card.dk .lab{color:#BDBDB8}
+.pill{display:block;background:var(--soft2);border-radius:12px;padding:10px 14px;font-size:14px;margin-top:14px}
+.card.dk .pill{background:#262626}
+.mean{background:var(--soft);border-radius:16px;padding:16px 20px;margin-top:16px;font-size:15px}
+.do{margin-top:16px;background:var(--bluebg);border:1px solid var(--blueline);border-radius:var(--r);overflow:hidden}
+.do summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:600;color:var(--blue);display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.do summary::-webkit-details-marker{display:none}
+.do summary .cnt{font-weight:400;font-size:14px;color:var(--bluetext)}
+.do ul{list-style:none;padding:0 22px 18px}
+.do li{display:flex;gap:12px;align-items:flex-start;padding:8px 0;color:var(--bluetext);font-size:15px}
+.do input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--blue)}
+.do li.done span{text-decoration:line-through;opacity:.6}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1.2fr);gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px}
+.row b{font-weight:600}.row .m{color:var(--muted)}.row .a{background:var(--redbg);color:var(--ink);border-radius:10px;padding:8px 12px}
+@media(max-width:700px){.row{grid-template-columns:1fr;gap:6px}}
+.statement{background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,44px);margin-bottom:16px}
+.statement h3{font-size:clamp(26px,3.6vw,40px)}.statement p{color:#D8D8D3;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.step b{display:block;font-size:17px}.step span{color:var(--muted);font-size:14px}
+.step.dk{background:var(--ink);color:#fff;border-color:var(--ink)}.step.dk span{color:#D8D8D3}
+</style>
+<main id="main">
+
+<section class="sec key" id="goal" data-t="The goal"><div class="wrap">
+<div class="sh"><div><h2>What this strategy will achieve for you</h2></div><div class="meta"><span class="keytag">Key</span>1 min</div></div>
+<div class="grid">
+<div class="card dk"><p class="lab">01</p><h3>Inbound calls from brand owners</h3><p>5–15 leads a month from Shopify brands doing $100K+/month.</p></div>
+<div class="card"><p class="lab">02</p><h3>Pre-sold calls</h3><p>They see your teardowns and results first, so calls are warmer and easier to close.</p></div>
+<div class="card"><p class="lab">03</p><h3>Warmer outbound and LinkedIn leads</h3><p>Send a video before or after a call. Prospects see how you think.</p></div>
+<div class="card"><p class="lab">04</p><h3>An asset that keeps working</h3><p>Videos keep bringing brands for months, even years. Unlike ads, they don’t stop.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="competitors" data-t="Competitors"><div class="wrap">
+<div class="sh"><div><h2>Competitor map</h2><p>The leading email channels on YouTube, what works for them, and who they reach.</p></div><div class="meta">2 min</div></div>
+<div class="grid">
+<div class="card"><h3>Max Sturtevant</h3><p class="lab">Wellcopy · 37K subscribers</p><p>Long Klaviyo and Figma tutorials, plus a paid course.</p><span class="pill"><b>Attracts:</b> email marketers and learners</span></div>
+<div class="card"><h3>Emiel Dingemans</h3><p class="lab">Magicianly</p><p>4-hour full Klaviyo courses.</p><span class="pill"><b>Attracts:</b> learners and DIY store owners</span></div>
+<div class="card"><h3>Elliot Kovac</h3><p class="lab">The Dispatch</p><p>3-hour courses and design tutorials.</p><span class="pill"><b>Attracts:</b> learners and freelancers</span></div>
+<div class="card"><h3>Aaron Bermingham</h3><p class="lab">Email design</p><p>“Watch me design” walkthroughs in Figma.</p><span class="pill"><b>Attracts:</b> designers</span></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><p class="lab">What works (keep it)</p><h3>Deep, search-friendly videos with real examples</h3><p>Your videos should do the same.</p></div>
+<div class="card dk"><p class="lab">Who they leave out</p><h3>The brand owner who wants it done for them</h3><p>They speak to people doing email, not owners who hire.</p></div>
+</div>
+<p class="mean"><b>What this means for you:</b> keep what works for them, and aim it at the owner who actually hires you.</p>
+</div></section>
+
+<section class="sec key" id="gaps" data-t="Gaps"><div class="wrap">
+<div class="sh"><div><h2>Nobody is targeting brand owners</h2><p>Four gaps in your market, and why you can fill each one.</p></div><div class="meta"><span class="keytag">Key</span>1 min</div></div>
+<div class="rows">
+<div class="row"><b>Brand-owner content</b><span class="m">Videos are made for people doing the work, not the owner paying.</span><span class="a">You already write for owners on LinkedIn.</span></div>
+<div class="row"><b>Real account teardowns</b><span class="m">Few show real brand accounts, before and after.</span><span class="a">Your client results, anonymised.</span></div>
+<div class="row"><b>A simple approach</b><span class="m">Most push complexity: 40 flows, endless splits.</span><span class="a">Your “9 flows, not 40” view.</span></div>
+<div class="row"><b>Owner decisions</b><span class="m">Agency vs in-house, AI tools, SMS: barely covered.</span><span class="a">You see these decisions every week.</span></div>
+</div>
+<details class="do" data-id="gaps"><summary>What to do <span class="cnt"></span></summary><ul>
+<li><input type="checkbox" id="gaps-1"><span>Before every video, ask: would a brand owner doing $100K+/month watch this? If not, change the angle.</span></li>
+</ul></details>
+</div></section>
+
+<section class="sec key" id="positioning" data-t="Positioning"><div class="wrap">
+<div class="sh"><div><h2>Your positioning</h2><p>The answer to the gaps: one clear message behind every video.</p></div><div class="meta"><span class="keytag">Key</span>1 min</div></div>
+<div class="statement"><h3>Email for brand owners, not email marketers.</h3><p>Simple, proven email that brings in revenue. No 40-flow nonsense.</p></div>
+<div class="grid">
+<div class="card"><p class="lab">Who it’s for</p><h3>Shopify brand owners doing $100K+/month</h3></div>
+<div class="card"><p class="lab">What they get</p><h3>Where email revenue leaks, and how to fix it</h3></div>
+<div class="card"><p class="lab">Why you</p><h3>Real client results and a simple system you already run</h3></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><p class="lab">Competitors say</p><h3>“Here’s how to build a flow.”</h3></div>
+<div class="card" style="background:var(--redbg);border-color:#F4C4C6"><p class="lab" style="color:var(--red)">You say</p><h3>“Here’s how much revenue you’re missing, and why.”</h3></div>
+</div>
+</div></section>
+
+<section class="sec" id="content" data-t="Content"><div class="wrap">
+<div class="sh"><div><h2>Content pillars and formats</h2><p>Four types of videos, each built from the gaps, in formats that fit how you already work.</p></div><div class="meta">2 min</div></div>
+<div class="grid">
+<div class="card dk"><p class="lab">01</p><h3>Revenue leaks</h3><p>Owners care most about money they’re losing.</p><span class="pill"><b>Example:</b> Why Meta takes credit for your email customers</span></div>
+<div class="card"><p class="lab">02</p><h3>Account teardowns</h3><p>Proof beats claims.</p><span class="pill"><b>Example:</b> How a brand went from 0% to 44% email revenue</span></div>
+<div class="card"><p class="lab">03</p><h3>The simple system</h3><p>Ranks in search and shows your method.</p><span class="pill"><b>Example:</b> The 9 flows that matter, and what to skip</span></div>
+<div class="card"><p class="lab">04</p><h3>Owner decisions</h3><p>Reaches owners about to hire.</p><span class="pill"><b>Example:</b> Agency vs in-house email: the real cost</span></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>Talking-head breakdown</h3><p>One idea or mistake, on camera. 8–15 minutes.</p></div>
+<div class="card"><h3>Account teardown</h3><p>Screen-share a real, anonymised Klaviyo account.</p></div>
+<div class="card"><h3>Email review</h3><p>Rewrite a weak email live, explaining every choice.</p></div>
+<div class="card"><h3>Client story</h3><p>Problem → what you changed → result.</p></div>
+</div>
+<details class="do" data-id="content"><summary>What to do <span class="cnt"></span></summary><ul>
+<li><input type="checkbox" id="content-1"><span>Start with revenue leaks and teardowns: they bring calls. System and decision videos bring search traffic.</span></li>
+<li><input type="checkbox" id="content-2"><span>Build every video on a real client situation. Your best LinkedIn posts are proven ideas.</span></li>
+<li><input type="checkbox" id="content-3"><span>Open with the result or the problem in the first 15 seconds.</span></li>
+<li><input type="checkbox" id="content-4"><span>Show real screens, numbers and emails. End by sending viewers to the next video.</span></li>
+</ul></details>
+</div></section>
+
+<section class="sec" id="views" data-t="Getting views"><div class="wrap">
+<div class="sh"><div><h2>Target traffic sources for your videos</h2><p>Four ways brand owners will find your videos.</p></div><div class="meta">1 min</div></div>
+<div class="grid">
+<div class="card"><h3>Search</h3><p>Owners type in a problem. Videos rank for years.</p></div>
+<div class="card"><h3>Suggested &amp; home feed</h3><p>Shown next to competitors’ videos when people click and keep watching.</p></div>
+<div class="card"><h3>Shorts → long videos</h3><p>Clips reach new viewers and send them to full videos.</p></div>
+<div class="card"><h3>LinkedIn &amp; your list</h3><p>Every video shared with your 3,700+ followers and leads.</p></div>
+</div>
+<div class="steps" style="margin-top:16px">
+<div class="step dk"><b>1 · Idea</b><span>Topics owners actually want to click.</span></div>
+<div class="step dk"><b>2 · Algorithm</b><span>High CTR (idea, title, thumbnail) and watch time (hook, payoff, structure).</span></div>
+<div class="step dk"><b>3 · Binge</b><span>End on a gap, then send them to the video that closes it.</span></div>
+</div>
+<details class="do" data-id="views"><summary>What to do <span class="cnt"></span></summary><ul>
+<li><input type="checkbox" id="views-1"><span>Put the owner’s exact problem in the title.</span></li>
+<li><input type="checkbox" id="views-2"><span>Make thumbnails stand out from look-alike tutorials.</span></li>
+<li><input type="checkbox" id="views-3"><span>Cut 3 Shorts per video, each linking to the full video.</span></li>
+<li><input type="checkbox" id="views-4"><span>Share each video on LinkedIn within 24 hours.</span></li>
+</ul></details>
+</div></section>
+
+<section class="sec" id="nurture" data-t="Nurture"><div class="wrap">
+<div class="sh"><div><h2>Nurturing before conversion</h2><p>Like your welcome flow: each video moves a viewer one step closer to booking.</p></div><div class="meta">2 min</div></div>
+<div class="steps">
+<div class="step"><b>Cold</b><span>Revenue leak videos</span></div>
+<div class="step"><b>Warm</b><span>System and decision videos</span></div>
+<div class="step"><b>Hot</b><span>Teardowns and client stories</span></div>
+<div class="step dk"><b>Booked call</b><span>Asks for your free audit</span></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>Binge paths</h3><p>Playlists and end screens that always point to the next step.</p></div>
+<div class="card"><h3>Proof in every video</h3><p>Show a real account or result for each tip you give.</p></div>
+<div class="card"><h3>Objection videos</h3><p>Cost, agency vs in-house, “will this work for my store?”</p></div>
+<div class="card"><h3>Series</h3><p>Recurring formats like “Fix one flow a week”, so owners come back.</p></div>
+<div class="card dk"><h3>Your own email flow</h3><p>Checklist downloads get a 5-email sequence, each linking a video.</p></div>
+<div class="card"><h3>Sales follow-ups</h3><p>Send the video that answers a lead’s question before and after calls.</p></div>
+</div>
+<details class="do" data-id="nurture"><summary>What to do <span class="cnt"></span></summary><ul>
+<li><input type="checkbox" id="nurture-1"><span>Start with two playlists: “Fix your email revenue” and “Client results”.</span></li>
+<li><input type="checkbox" id="nurture-2"><span>List the 3 objections you hear most on calls. Make one video for each.</span></li>
+</ul></details>
+</div></section>
+
+<section class="sec" id="convert" data-t="Booking calls"><div class="wrap">
+<div class="sh"><div><h2>Views to booked calls</h2><p>Clear, low-pressure ways for a ready owner to take the next step.</p></div><div class="meta">1 min</div></div>
+<div class="grid">
+<div class="card"><h3>Spoken CTA</h3><p>Offer your free 90-day audit mid-video and at the end.</p></div>
+<div class="card"><h3>Pinned comment &amp; description</h3><p>The booking link, first line.</p></div>
+<div class="card"><h3>Proof on screen</h3><p>Your 20%-or-refund offer and client results.</p></div>
+<div class="card"><h3>For viewers not ready</h3><p>A 9-flow checklist (lead magnet), then your newsletter.</p></div>
+</div>
+<details class="do" data-id="convert"><summary>What to do <span class="cnt"></span></summary><ul>
+<li><input type="checkbox" id="convert-1"><span>Offer the audit right after a video shows a leak.</span></li>
+<li><input type="checkbox" id="convert-2"><span>Add 2–3 qualifying questions before booking.</span></li>
+<li><input type="checkbox" id="convert-3"><span>Send not-ready viewers to the next video, not away from YouTube.</span></li>
+</ul></details>
+</div></section>
+
+<style>
+.vids{display:grid;gap:12px}
+.vid{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.vid summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 22px;min-height:44px}
+.vid summary::-webkit-details-marker{display:none}
+.vid .n{width:40px;height:40px;border-radius:50%;background:var(--soft2);display:grid;place-items:center;font-weight:600}
+.vid[open] .n,.vid.rec .n{background:var(--ink);color:#fff}
+.vid .t b{display:block;font-size:17px;font-weight:600}.vid .t span{font-size:13px;color:var(--faint)}
+.vid .chev{font-size:20px;color:var(--faint);transition:transform .2s}.vid[open] .chev{transform:rotate(90deg)}
+.vb{padding:0 22px 22px;display:grid;gap:12px}
+.hook{background:var(--ink);color:#fff;border-radius:18px;padding:22px}
+.hook p{font-size:17px;line-height:1.6;margin-top:6px}
+.hook .lab,.thumb .lab{font-size:13px;color:#BDBDB8}
+.thumb{background:var(--redbg);border-radius:18px;padding:18px 22px}.thumb .lab{color:var(--red)}.thumb b{font-size:22px;display:block}.thumb span{color:var(--muted);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.facts div{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:14px}.facts .lab{color:var(--faint);font-size:12px;margin-bottom:4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts button{font:500 14px 'Lexend',sans-serif;border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer;border:1px solid var(--line2);background:#fff}
+.acts button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:70}
+.toast.show{opacity:1}
+</style>
+<section class="sec key" id="videos" data-t="Your 6 videos"><div class="wrap">
+<div class="sh"><div><h2>Your first 6 videos, ready to record</h2><p>Tap a video to open its brief: title, hook, thumbnail and how it gets views. Copy the hook straight into your notes.</p></div><div class="meta"><span class="keytag">Key</span>3 min</div></div>
+<div class="vids" id="vids"></div>
+</div></section>
+
+<style>
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.mo{border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.mo.dk{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mo .lab{font-size:13px;color:var(--faint)}.mo.dk .lab{color:#BDBDB8}
+.mo h3{font-size:21px;margin:6px 0 12px}
+.mo label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;font-size:15px;cursor:pointer;border-top:1px solid var(--line)}
+.mo.dk label{border-color:#2a2a2a}
+.mo input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ink)}
+.mo.dk input{accent-color:#fff}
+.prog{height:8px;background:var(--soft2);border-radius:8px;margin:18px 0 6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ink);width:0}
+</style>
+<section class="sec" id="plan" data-t="90-day plan"><div class="wrap">
+<div class="sh"><div><h2>Your 90-day plan</h2><p>Proof first, then search, then double down on what works. Tick tasks off as you go.</p></div><div class="meta">1 min</div></div>
+<div class="plan" id="planc"></div>
+<div class="prog"><i id="pbar"></i></div><p class="note" id="ptxt" style="font-size:13px;color:var(--faint)"></p>
+<p class="mean"><b>By day 90:</b> steady uploads, first inbound calls, and clear data on what to double down on.</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.two .card ul{margin:12px 0 0 18px;color:var(--muted);font-size:15px}.two .card li{padding:3px 0}
+.two .card.dk ul{color:#E6E6E2}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin-top:16px}
+.who div{border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px}
+.who div.you{background:var(--redbg);border-color:#F4C4C6}
+.who b{display:block;font-size:15px}.who span{color:var(--muted)}
+.cta{margin-top:24px;background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,44px);display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.cta h3{font-size:clamp(22px,3vw,32px);max-width:24ch}.cta p{color:#BDBDB8;margin-top:8px;font-size:14px}
+.cta .btn-light{border-color:#fff}
+</style>
+<section class="sec key" id="next" data-t="Next step"><div class="wrap">
+<div class="sh"><div><h2>Two ways to put this plan to work</h2></div><div class="meta"><span class="keytag">Key</span>1 min</div></div>
+<div class="two">
+<div class="card"><p class="lab">Option 1</p><h3>Do it yourself</h3><p>Every week, for at least 6 months, you or your team handle:</p>
+<ul><li>Researching topics owners will click</li><li>Scripts that keep viewers watching</li><li>Titles and thumbnails, and testing them</li><li>Briefing an editor, reviewing every cut</li><li>SEO, publishing, Shorts and Reels</li><li>Tracking clicks, watch time and calls</li></ul>
+<p style="margin-top:12px;font-size:13px;color:var(--faint)">The plan on this page is yours to use either way.</p></div>
+<div class="card dk"><p class="lab">Option 2</p><h3>Hire scld media</h3><p style="color:#fff">Goal: help you add $20K–$30K in monthly revenue within 180 days, using YouTube &amp; Instagram.</p>
+<ul><li>Commission basis</li><li>No retainer, no monthly service fee</li><li>We run everything. Your part: about 6–8 hours a month, mostly recording</li></ul>
+<span class="pill">You already sell on results. We work the same way.</span></div>
+</div>
+<div class="who" id="who"></div>
+<div class="cta"><div><h3>Want to go deeper? Book a free strategy session, whether or not you work with us.</h3><p>scld.media · contact@scld.media</p></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-light" href="https://cal.com/scldmedia/call" target="_blank" rel="noopener">Book a call</a><a class="btn btn-light" style="background:transparent;color:#fff" href="https://www.linkedin.com/messaging/" target="_blank" rel="noopener">Reply on LinkedIn</a></div></div>
+</div></section>
+</main>
+
+<style>
+.foot{padding:40px 0 120px;color:var(--faint);font-size:13px}
+.mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none}
+.mcta a{width:100%;justify-content:center;box-shadow:0 10px 30px rgba(16,16,16,.2)}
+@media(max-width:700px){.mcta{display:block}.nav .btn-dark{display:none}}
+</style>
+<footer class="foot"><div class="wrap">Prepared by scld media for Strike Copy · December 2026</div></footer>
+<div class="mcta"><a class="btn btn-dark" href="https://cal.com/scldmedia/call" target="_blank" rel="noopener">Book a free strategy session</a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const V=[
+{t:"Meta Is Taking Credit for Your Email Sales",p:"Revenue leaks · attract",h:"This brand made $100K a month with zero email. The day we turned email on, their Meta ads dropped off a cliff. Nothing broke. Meta had been taking credit for customers who were buying again anyway. Here’s how to check if it’s happening to you.",th:"“0% → 44%”",td:"Meta logo shrinking next to Klaviyo growing.",s:"meta ads attribution · klaviyo attribution",tr:"Suggested & home: owners already running Meta ads. Search second.",f:"Talking head + screen share of the attribution reports. 10–12 min.",c:"Audit offer right after the check. End screen → Video 4."},
+{t:"The Only 9 Klaviyo Flows Your Store Needs",p:"The simple system · attract",h:"Gurus will tell you that you need 40 Klaviyo flows. You don’t. 40% of revenue from email takes 9. I’ll walk you through each one, what it does, and which flows you can switch off today.",th:"“9 > 40”",td:"A long messy flow list crossed out next to 9 clean ones.",s:"klaviyo email flows (~22K searches a month) · klaviyo shopify",tr:"Search first: it keeps bringing views for years.",f:"Screen-share walkthrough, one chapter per flow. 15–20 min.",c:"After flow 3: “Missing any? Free audit.” End screen → Video 6."},
+{t:"How to Grow Your Email List Every Month",p:"The simple system · attract",h:"If you lose more subscribers than you gain each month, you’re a couple of months away from burning your list. Most brands never check. Here’s the one number we track on every account, and the popup setup that fixes it.",th:"“Your list is shrinking”",td:"A list-size chart going down, then up.",s:"klaviyo pop up form · grow email list shopify",tr:"Search first, then suggested next to popup tutorials.",f:"Screen share: the metric, then real popups before and after. 12–15 min.",c:"Not ready? The 9-flow checklist. End screen → Video 2."},
+{t:"0% to 44% Email Revenue: Full Klaviyo Teardown",p:"Account teardowns · convert",h:"This Shopify brand made $100K a month, and email brought in none of it. Today email drives 44% of revenue. I’ll open the account and show you exactly what we built, in the order we built it.",th:"“0% → 44%”",td:"Before and after dashboards, client name hidden.",s:"klaviyo case study · email marketing case study shopify",tr:"Suggested from Videos 1 and 2. Send it to prospects after calls.",f:"Case study: problem → what we built → result. 15–20 min.",c:"“Want this breakdown for your store? Free audit.” End screen → Video 6."},
+{t:"New Year Sale Emails: The Plan We Run for Shopify Brands",p:"The simple system · attract",h:"The New Year sale email strategy that I'll be showing in this video has been developed by me based on years of my experience in ecommerce email marketing. This is the only video that you need for this New Year sale season.",th:"“New Year sale plan”",td:"A simple send calendar, late December to early January.",s:"new year sale email · new year email marketing ideas",tr:"Suggested and search at the end of December. Reusable every year.",f:"Screen share of the send calendar and example emails. 10–12 min.",c:"“Want this plan built for your store? Free audit.” End screen → Video 2."},
+{t:"Is Your Email Making Under 20% of Revenue? Check This",p:"Revenue leaks · convert",h:"If email brings in less than 20% of your store’s revenue, money is leaking. Open your Klaviyo dashboard now. In 5 minutes you’ll know exactly where it’s leaking.",th:"“Under 20%?”",td:"A Klaviyo dashboard with the gap circled.",s:"klaviyo benchmarks · email marketing revenue percentage",tr:"End screens from every other video. Search second.",f:"Follow-along checklist on screen. 8–12 min.",c:"The audit is the natural next step: offer it twice. End screen → Video 1."}
+];
+const P=[
+{m:"Month 1",t:"Set up and prove",d:1,i:["Channel refresh and playlists","4 videos: teardowns and revenue leaks","Audit CTA live"]},
+{m:"Month 2",t:"Add search and reach",i:["4 videos, incl. search-led topics","Shorts and Reels: 3 per video","Every video shared on LinkedIn"]},
+{m:"Month 3",t:"Review and double down",i:["Check CTR, watch time, calls","More of the topics that bring calls","Plan the next batch"]}
+];
+const W=[["Strategy and research","Done for you"],["Monthly video ideas","You approve · 2 min a month",1],["Scripts","Your input · 5–10 min a video",1],["Recording","You record · 20–60 min a video",1],["Editing","Done for you"],["Titles and thumbnails","Done for you"],["SEO and publishing","Done for you"],["Shorts and Reels","Done for you"],["Lead capture","Done for you"],["Tracking and monthly review","Done for you"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="scld-oscar-v1";
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const toast=m=>{const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._);t._=setTimeout(()=>t.classList.remove("show"),1600)};
+
+document.getElementById("vids").innerHTML=V.map((v,i)=>`<details class="vid${st["rec-"+i]?" rec":""}" id="vid-${i}"><summary><span class="n">${i+1}</span><span class="t"><b>${esc(v.t)}</b><span>${esc(v.p)}</span></span><span class="chev" aria-hidden="true">›</span></summary>
+<div class="vb"><div class="hook"><span class="lab">Hook · first 30 seconds</span><p>“${esc(v.h)}”</p></div>
+<div class="thumb"><span class="lab">Thumbnail</span><b>${esc(v.th)}</b><span>${esc(v.td)}</span></div>
+<div class="facts"><div><p class="lab">Search terms</p>${esc(v.s)}</div><div><p class="lab">Traffic</p>${esc(v.tr)}</div><div><p class="lab">Format</p>${esc(v.f)}</div><div><p class="lab">CTA &amp; next video</p>${esc(v.c)}</div></div>
+<div class="acts"><button type="button" data-copy="h" data-i="${i}">Copy hook</button><button type="button" data-copy="b" data-i="${i}">Copy full brief</button><button type="button" class="${st["rec-"+i]?"on":""}" data-rec="${i}">${st["rec-"+i]?"Recorded ✓":"Mark as recorded"}</button></div></div></details>`).join("");
+
+document.getElementById("planc").innerHTML=P.map((p,a)=>`<div class="mo${p.d?" dk":""}"><p class="lab">${p.m}</p><h3>${p.t}</h3>${p.i.map((x,b)=>`<label><input type="checkbox" id="plan-${a}-${b}"><span>${esc(x)}</span></label>`).join("")}</div>`).join("");
+document.getElementById("who").innerHTML=W.map((w,i)=>`<div class="${w[2]?"you":""}"><b>${i} · ${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("");
+
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const sync=()=>{
+document.querySelectorAll(".do").forEach(d=>{const c=[...d.querySelectorAll("input")];const n=c.filter(x=>x.checked).length;d.querySelector(".cnt").textContent=n+" of "+c.length+" done";c.forEach(x=>x.closest("li").classList.toggle("done",x.checked))});
+const pc=[...document.querySelectorAll("#planc input")],pn=pc.filter(x=>x.checked).length;
+document.getElementById("pbar").style.width=(pn/pc.length*100)+"%";document.getElementById("ptxt").textContent=pn+" of "+pc.length+" plan tasks done";
+};
+boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener("change",()=>{st[b.id]=b.checked;save();sync()})});
+sync();
+
+document.getElementById("vids").addEventListener("click",async e=>{
+const c=e.target.closest("[data-copy]"),r=e.target.closest("[data-rec]");
+if(c){const v=V[+c.dataset.i];const txt=c.dataset.copy==="h"?v.h:`Title: ${v.t}\nHook: ${v.h}\nThumbnail: ${v.th} – ${v.td}\nSearch terms: ${v.s}\nTraffic: ${v.tr}\nFormat: ${v.f}\nCTA & next video: ${v.c}`;
+try{await navigator.clipboard.writeText(txt);toast("Copied")}catch(err){toast("Copy isn’t available here")}}
+if(r){const i=r.dataset.rec;st["rec-"+i]=!st["rec-"+i];save();r.classList.toggle("on",st["rec-"+i]);r.textContent=st["rec-"+i]?"Recorded ✓":"Mark as recorded";document.getElementById("vid-"+i).classList.toggle("rec",st["rec-"+i])}
+});
+
+const secs=[...document.querySelectorAll(".sec")];
+document.getElementById("toc").innerHTML=secs.map(s=>`<a href="#${s.id}" class="${s.classList.contains("key")?"key":""}">${esc(s.dataset.t)}${s.classList.contains("key")?'<span class="k" aria-label="key section"></span>':""}</a>`).join("");
+const links=[...document.querySelectorAll("#toc a")];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));const on=document.querySelector("#toc a.on");if(on)on.scrollIntoView({block:"nearest",inline:"nearest"})}})},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(s=>io.observe(s));
+
+const track=(n,p)=>{try{window.gtag&&gtag('event',n,Object.assign({strategy:'oscar'},p))}catch(e){}};
+const seen=new Set();
+const io2=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&!seen.has(en.target.id)){seen.add(en.target.id);track('strategy_section_view',{section:en.target.id})}}),{threshold:.4});
+secs.forEach(s=>io2.observe(s));
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="cal.com"],a[href*="linkedin.com"]');if(a)track('strategy_cta_click',{cta:a.href.includes('cal.com')?'book_call':'linkedin'})});
+document.querySelectorAll('.vid').forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open)track('strategy_video_open',{video:i+1})}));
+document.getElementById('mode').addEventListener('click',()=>track('strategy_short_mode',{on:document.body.classList.contains('short')}));
+
+const bar=document.getElementById("bar");
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+const mode=document.getElementById("mode");
+const setMode=on=>{document.body.classList.toggle("short",on);mode.setAttribute("aria-pressed",on);mode.textContent=on?"Show full strategy":"5-minute version";mode.classList.toggle("btn-dark",on);mode.classList.toggle("btn-light",!on);st.short=on;save();onScroll()};
+mode.addEventListener("click",()=>setMode(!document.body.classList.contains("short")));
+setMode(!!st.short);
+}
+</script>
+</body>
+</html>
