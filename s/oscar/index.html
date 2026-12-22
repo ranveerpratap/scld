@@ -33,7 +33,7 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .logo{font-weight:600;text-decoration:none;letter-spacing:-.02em}
-.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line)}
+.toc{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line)}
 .toc::-webkit-scrollbar{display:none}
 .toc a{flex:none;text-decoration:none;font-size:14px;color:var(--muted);padding:12px 12px;border-bottom:2px solid transparent;white-space:nowrap}
 .toc a.on{color:var(--ink);border-color:var(--ink)}
@@ -382,7 +382,7 @@ if(r){const i=r.dataset.rec;st["rec-"+i]=!st["rec-"+i];save();r.classList.toggle
 const secs=[...document.querySelectorAll(".sec")];
 document.getElementById("toc").innerHTML=secs.map(s=>`<a href="#${s.id}" class="${s.classList.contains("key")?"key":""}">${esc(s.dataset.t)}${s.classList.contains("key")?'<span class="k" aria-label="key section"></span>':""}</a>`).join("");
 const links=[...document.querySelectorAll("#toc a")];
-const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));const on=document.querySelector("#toc a.on");if(on)on.scrollIntoView({block:"nearest",inline:"nearest"})}})},{rootMargin:"-40% 0px -55% 0px"});
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));const on=document.querySelector("#toc a.on"),tc=document.getElementById("toc");if(on&&(on.offsetLeft<tc.scrollLeft||on.offsetLeft+on.offsetWidth>tc.scrollLeft+tc.clientWidth))tc.scrollTo({left:on.offsetLeft-16,behavior:"smooth"})}})},{rootMargin:"-40% 0px -55% 0px"});
 secs.forEach(s=>io.observe(s));
 
 const track=(n,p)=>{try{window.gtag&&gtag('event',n,Object.assign({strategy:'oscar'},p))}catch(e){}};
