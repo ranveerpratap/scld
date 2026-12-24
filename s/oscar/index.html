@@ -77,6 +77,8 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 .inside li{padding:9px 0 9px 22px;position:relative;font-size:16px;border-top:1px solid var(--line)}
 .inside li::before{content:"";position:absolute;left:2px;top:18px;width:7px;height:7px;border-radius:50%;background:var(--ink)}
 .inside b{font-weight:600}
+.inpills{display:flex;flex-wrap:wrap;gap:10px}
+.inpills span{background:#fff;border:1px solid var(--line2);border-radius:14px;padding:12px 18px;font-size:17px;font-weight:600}
 .loom{margin-top:16px;border:1px dashed var(--line2);border-radius:var(--r);padding:18px 24px;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px}
 .play{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
 </style>
@@ -87,13 +89,7 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 <p class="sub">A plan to bring Shopify brands doing $100K+/month to you through YouTube, with your first 6 videos ready to record.</p>
 <div class="inside">
 <h3>What’s inside</h3>
-<ul>
-<li><b>Your YouTube strategy:</b> competitors, gaps you can own, and your positioning</li>
-<li><b>What to post:</b> the 4 topics your videos cover and 4 simple video styles</li>
-<li><b>Getting views and calls:</b> where viewers come from, how to build trust, how to get them to book</li>
-<li><b>6 ready-to-record videos:</b> titles, opening lines, thumbnails and how each one gets views</li>
-<li><b>A 90-day plan</b> with checklists you can tick off</li>
-</ul>
+<div class="inpills"><span>Full YouTube Strategy</span><span>90-day Action Plan</span><span>6 Ready To Record Video Ideas</span></div>
 </div>
 <div class="offer">
 <a href="#goal"><span class="tagc">Option 1 · No strings attached</span><b>Use this plan yourself</b><span>Everything on this page is yours to implement, whether or not we ever work together.</span></a>
@@ -230,8 +226,8 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 </ul></details>
 </div></section>
 
-<section class="sec" id="views" data-t="Getting views"><div class="wrap">
-<div class="sh"><div><h2>Where your viewers will come from</h2><p>Four places brand owners will find your videos.</p></div><div class="meta">1 min</div></div>
+<section class="sec" id="views" data-t="Traffic sources"><div class="wrap">
+<div class="sh"><div><h2>Targeted Traffic Sources</h2><p>Four places brand owners will find your videos.</p></div><div class="meta">1 min</div></div>
 <div class="grid">
 <div class="card"><h3>YouTube search</h3><p>Owners type a problem into YouTube and find your video. These keep getting views for years.</p></div>
 <div class="card"><h3>Recommended videos</h3><p>YouTube shows your video next to similar videos people are already watching.</p></div>
@@ -252,23 +248,46 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 </ul></details>
 </div></section>
 
+<style>
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);gap:8px;align-items:stretch}
+.fl{border-radius:var(--r);padding:24px;border:1px solid}
+.fl h3{font-size:20px;margin-bottom:2px}
+.fl .who{font-size:14px;margin-bottom:14px}
+.fl ul{list-style:none;display:grid;gap:8px}
+.fl li{background:rgba(255,255,255,.75);border-radius:12px;padding:10px 12px;font-size:15px}
+.fl li b{font-weight:600}
+.fl.b{background:#EDF2FF;border-color:#C7D5FB}.fl.b h3,.fl.b .who{color:#2450D6}
+.fl.y{background:#FFF6DB;border-color:#F2DE9B}.fl.y h3,.fl.y .who{color:#8A6500}
+.fl.r{background:#FDECEC;border-color:#F4C4C6}.fl.r h3,.fl.r .who{color:#C9353B}
+.arr{display:grid;place-items:center;font-size:28px;color:var(--faint)}
+.endc{margin-top:14px;background:var(--ink);color:#fff;border-radius:16px;padding:16px 22px;font-size:16px}
+@media(max-width:860px){.flow{grid-template-columns:1fr}.arr{transform:rotate(90deg);height:32px}}
+.ctahl{background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(24px,3.5vw,36px);margin-bottom:16px;display:grid;gap:10px}
+.ctahl h3{font-size:clamp(22px,3vw,30px)}.ctahl p{color:#D8D8D3;font-size:16px;max-width:70ch}
+.nocom{display:inline-block;background:#fff;color:var(--ink);font-weight:600;border-radius:12px;padding:10px 16px;font-size:16px;justify-self:start}
+</style>
 <section class="sec" id="nurture" data-t="Nurturing"><div class="wrap">
-<div class="sh"><div><h2>Nurturing cold viewers</h2><p>Most viewers won’t book after one video. These steps build trust until they’re ready.</p></div><div class="meta">2 min</div></div>
-<div class="steps">
-<div class="step"><b>1. New viewer</b><span>Watches a money-leak video</span></div>
-<div class="step"><b>2. Interested</b><span>Watches how-to and decision videos</span></div>
-<div class="step"><b>3. Ready</b><span>Watches client results</span></div>
-<div class="step dk"><b>4. Books a call</b><span>Asks for your free audit</span></div>
+<div class="sh"><div><h2>Nurturing cold viewers</h2><p>Most viewers won’t book after one video. Each stage needs different content to move them to the next.</p></div><div class="meta">2 min</div></div>
+<div class="flow">
+<div class="fl b"><h3>New viewers</h3><p class="who">Just found you. Don’t trust you yet.</p><ul>
+<li><b>Money-leak videos</b> that show a problem they have</li>
+<li><b>Playlists</b> so one video leads to the next</li>
+<li><b>Free 9-flow checklist</b> (lead magnet), then 5 emails, each linking a video</li>
+</ul></div>
+<div class="arr" aria-hidden="true">→</div>
+<div class="fl y"><h3>Interested viewers</h3><p class="who">Trust how you think. Still unsure.</p><ul>
+<li><b>How-to guides</b> that show your method</li>
+<li><b>Videos answering doubts:</b> cost, agency vs in-house, “will this work for my store?”</li>
+<li><b>A weekly series</b> that brings them back</li>
+</ul></div>
+<div class="arr" aria-hidden="true">→</div>
+<div class="fl r"><h3>Ready viewers</h3><p class="who">Want results like your clients.</p><ul>
+<li><b>Case studies:</b> before, what you changed, after</li>
+<li><b>Testimonials</b> from brand owners</li>
+<li><b>Free 90-day audit</b> offer</li>
+</ul></div>
 </div>
-<div class="blockh"><h3>6 ways to build trust</h3></div>
-<div class="grid" style="margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
-<div class="card"><h3>Playlists</h3><p>Group videos so one leads to the next, and set end screens to the next step.</p></div>
-<div class="card"><h3>Proof in every video</h3><p>Back each tip with a real account or result.</p></div>
-<div class="card"><h3>Answer their doubts</h3><p>Make videos on cost, agency vs in-house, and “will this work for my store?”</p></div>
-<div class="card"><h3>Repeat a format</h3><p>A weekly series, like “Fix one flow a week”, gives owners a reason to come back.</p></div>
-<div class="card dk"><h3>Your own email flow</h3><p>People who download your checklist get 5 emails, each linking a video.</p></div>
-<div class="card"><h3>Use videos in sales</h3><p>Send the video that answers a lead’s question, before and after calls.</p></div>
-</div>
+<p class="endc">→ Ready viewers book a call for the free audit.</p>
 <details class="do" data-id="nurture"><summary>What to do <span class="cnt"></span></summary><ul>
 <li><input type="checkbox" id="nurture-1"><span>Make two playlists first: “Fix your email revenue” and “Client results”.</span></li>
 <li><input type="checkbox" id="nurture-2"><span>Write down the 3 doubts you hear most on calls. Make one video for each.</span></li>
@@ -276,18 +295,19 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 </div></section>
 
 <section class="sec" id="convert" data-t="Booking calls"><div class="wrap">
-<div class="sh"><div><h2>Turning viewers into booked calls</h2><p>Simple, low-pressure ways for a ready owner to book.</p></div><div class="meta">1 min</div></div>
+<div class="sh"><div><h2>Turning viewers into booked calls</h2><p>Nurturing does most of the work. This part is only for viewers who are already ready to talk.</p></div><div class="meta">1 min</div></div>
+<div class="ctahl"><p style="color:#BDBDB8;font-size:14px">The main CTA</p><h3>Low-friction CTA: your free 90-day plan and audit</h3><p>Make the offer about what they get: a free audit of their Klaviyo account and a 90-day plan, worth having even if they never hire you.</p><span class="nocom">No commitment. No obligation to buy.</span><p>Say this clearly every time you mention the audit. It removes the risk of booking.</p></div>
 <div class="grid">
-<div class="card"><h3>Ask in the video</h3><p>Offer your free 90-day audit in the middle and at the end.</p></div>
+<div class="card"><h3>Case studies</h3><p>Show real client results: where they started, what you changed, what happened.</p></div>
+<div class="card"><h3>Testimonials</h3><p>Short clips or quotes from brand owners you’ve worked with.</p></div>
 <div class="card"><h3>Link under the video</h3><p>Booking link in the first line of the description and in a pinned comment.</p></div>
-<div class="card"><h3>Show proof</h3><p>Show your 20%-or-refund offer and client results on screen.</p></div>
-<div class="card"><h3>Help people not ready yet</h3><p>Offer a free 9-flow checklist, then add them to your newsletter.</p></div>
+<div class="card"><h3>Help people not ready yet</h3><p>Send them to your free 9-flow checklist and your next video.</p></div>
 </div>
-<p class="mean"><b>Say it like this:</b> “If email is under 20% of your revenue, grab a free audit. Link below.”</p>
+<p class="mean"><b>Say it like this:</b> “Want a free audit of your Klaviyo account? No commitment, no obligation to work with us. Link below.”</p>
 <details class="do" data-id="convert"><summary>What to do <span class="cnt"></span></summary><ul>
-<li><input type="checkbox" id="convert-1"><span>Offer the audit right after a video shows a money leak.</span></li>
+<li><input type="checkbox" id="convert-1"><span>Offer the audit right after a video shows a money leak, and always say “no commitment”.</span></li>
 <li><input type="checkbox" id="convert-2"><span>Ask 2–3 short questions before someone can book, so only good-fit brands get on calls.</span></li>
-<li><input type="checkbox" id="convert-3"><span>Point viewers who aren’t ready to your next video.</span></li>
+<li><input type="checkbox" id="convert-3"><span>Add one testimonial or case study clip to every video.</span></li>
 </ul></details>
 </div></section>
 
