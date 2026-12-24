@@ -197,7 +197,7 @@ h1,h2,h3{letter-spacing:-.03em;font-weight:600;line-height:1.08}
 .foot{padding:40px 0 120px;color:var(--faint);font-size:13px}
 .mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none}
 .mcta a{width:100%;justify-content:center;box-shadow:0 10px 30px rgba(16,16,16,.2)}
-@media(max-width:700px){.mcta{display:block}.nav .btn-dark{display:none}}
+@media(max-width:700px){.mcta{display:block}.nav a.btn-dark{display:none}}
 </style>
 <style>
 .grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
@@ -333,8 +333,7 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const toast=m=>{const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._);t._=setTimeout(()=>t.classList.remove("show"),1600)};
 
 document.getElementById("vids").innerHTML=V.map((v,i)=>`<details class="vid${st["rec-"+i]?" rec":""}" id="vid-${i}"><summary><span class="n">${i+1}</span><span class="t"><b>${esc(v.t)}</b><span>${esc(v.p)}</span></span><span class="chev" aria-hidden="true">›</span></summary>
-<div class="vb"><div class="facts"><div><p class="lab">Why first</p>${esc(v.w)}</div><div><p class="lab">Found through</p>${esc(v.tr)}</div><div><p class="lab">Next step for the viewer</p>${esc(v.c)}</div></div>
-<div class="acts"><button type="button" class="${st["rec-"+i]?"on":""}" data-rec="${i}">${st["rec-"+i]?"Recorded ✓":"Mark as recorded"}</button></div></div></details>`).join("");
+<div class="vb"><div class="facts"><div><p class="lab">Why first</p>${esc(v.w)}</div><div><p class="lab">Found through</p>${esc(v.tr)}</div><div><p class="lab">Next step for the viewer</p>${esc(v.c)}</div></div></div></details>`).join("");
 
 document.getElementById("planc").innerHTML=P.map((p,a)=>`<div class="mo${p.d?" dk":""}"><p class="lab">${p.m}</p><h3>${p.t}</h3>${p.i.map((x,b)=>`<label><input type="checkbox" id="plan-${a}-${b}"><span>${esc(x)}</span></label>`).join("")}</div>`).join("");
 document.getElementById("who").innerHTML=W.map((w,i)=>`<div class="${w[2]?"you":""}"><b>${i} · ${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("");
@@ -347,11 +346,6 @@ document.getElementById("pbar").style.width=(pn/pc.length*100)+"%";document.getE
 };
 boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener("change",()=>{st[b.id]=b.checked;save();sync()})});
 sync();
-
-document.getElementById("vids").addEventListener("click",e=>{
-const r=e.target.closest("[data-rec]");
-if(r){const i=r.dataset.rec;st["rec-"+i]=!st["rec-"+i];save();r.classList.toggle("on",st["rec-"+i]);r.textContent=st["rec-"+i]?"Recorded ✓":"Mark as recorded";document.getElementById("vid-"+i).classList.toggle("rec",st["rec-"+i])}
-});
 
 const secs=[...document.querySelectorAll(".sec")];
 document.getElementById("toc").innerHTML=secs.map(s=>`<a href="#${s.id}" class="${s.classList.contains("key")?"key":""}">${esc(s.dataset.t)}${s.classList.contains("key")?'<span class="k" aria-label="key section"></span>':""}</a>`).join("");
